@@ -1,5 +1,7 @@
 # Minimal Web Templates
 
+[![Tests](https://github.com/kimtanong/minimal-web-templates/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/minimal-web-templates/actions/workflows/tests.yml)
+
 Two original, lightweight static website starters. No proprietary assets, external fonts, JavaScript dependencies or build tools.
 
 | Template | Use |
