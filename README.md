@@ -9,6 +9,10 @@ Two original, lightweight static website starters. No proprietary assets, extern
 | [Fieldnotes](templates/fieldnotes/index.html) | A research or personal project portfolio |
 | [Service Desk](templates/service-desk/index.html) | A small service business landing page |
 
+## Download
+
+[Download the versioned source from GitHub Releases](https://github.com/kimtanong/minimal-web-templates/releases). Extract the archive, then open either template's `index.html`. Keep its adjacent stylesheet in place. No installation or sign-in is required.
+
 ## Preview
 
 Run from the root with Python 3:
